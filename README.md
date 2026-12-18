@@ -9,13 +9,13 @@
   <img src="https://img.shields.io/badge/Benchmark-Coming_Soon-lightgrey.svg" alt="Benchmark coming soon">
 </p>
 
-## Overview
-
-**DevicesWorld** is a benchmark for evaluating how AI agents coordinate tasks across Android phones, Linux desktops, and simulated smart homes. Agents gather information on one device and use it to act on another. Automated checks verify whether they achieved the user’s goal across all participating devices.
-
 <p align="center">
   <img src="assets/devicesworld_teaser.png" alt="The agent combines a phone calendar and desktop instructions to schedule room preparation in SmartHome, then records and confirms the result.">
 </p>
+
+## Overview
+
+**DevicesWorld** is a benchmark for evaluating how AI agents coordinate tasks across Android phones, Linux desktops, and simulated smart homes. Agents gather information on one device and use it to act on another. Automated checks verify whether they achieved the user’s goal across all participating devices.
 
 ## News
 
@@ -25,11 +25,10 @@
 ## Citation
 
 ```bibtex
-@inproceedings{li2027devicesworld,
-  title={{DevicesWorld}: Benchmarking Cross-Device Agents in Heterogeneous Environments},
-  author={Huatao Li and Xinwei Geng and Yuheng Wang and Runde Yang and Hantao Chen and Xiaoyu Bian and Zhengyang Li and Ge Yan and Shu Yao and Jingru Fan and Yutong Li and Xuhui Ren and Yuanyuan Zhao and Fei Huang and Chen Qian},
-  booktitle={International Conference on Learning Representations (ICLR)},
-  year={2027},
-  url={https://arxiv.org/abs/2607.13465}
+@article{devicesworld,
+  title   = {DevicesWorld: Benchmarking Cross-Device Agents in Heterogeneous Environments},
+  author  = {Li, Huatao and Geng, Xinwei and Wang, Yuheng and Yang, Runde and Chen, Hantao and Bian, Xiaoyu and Li, Zhengyang and Yan, Ge and Yao, Shu and Fan, Jingru and Li, Yutong and Ren, Xuhui and Zhao, Yuanyuan and Huang, Fei and Qian, Chen},
+  journal = {arXiv preprint arXiv:2607.13465},
+  year    = {2026}
 }
 ```
