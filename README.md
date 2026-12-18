@@ -15,7 +15,13 @@
 
 ## Overview
 
-**DevicesWorld** is a benchmark for evaluating how AI agents coordinate tasks across Android phones, Linux desktops, and simulated smart homes. Agents gather information on one device and use it to act on another. Automated checks verify whether they achieved the user’s goal across all participating devices.
+Many everyday tasks require coordination across phones, computers, and smart home devices. Yet most executable benchmarks evaluate agents in a single environment. **DevicesWorld** is a benchmark that lets agents interact with Android phones, Linux desktops, and simulated IoT devices through a single interface. It covers 25 applications and 17 website categories (42 in total). Automated checks verify the outcomes of **5,894 executable tasks**, including **5,614 cross-device tasks**.
+
+On the 200 tasks in **DevicesWorld-Lite**, we evaluated 11 models and two agent frameworks. The best of these 13 baselines achieved an end-to-end success rate of **40.00%**, compared with **84.00%** for humans.
+
+To study where coordination breaks down, we split 60 cross-device tasks into 237 single-device subtasks. Three models achieved success rates of **79.75%–90.30%** on these subtasks in isolation. For each model, we then selected the original tasks for which it had passed every subtask independently. Each model still failed at least two-thirds of those tasks end to end (**66.67%–77.78%** across models).
+
+DevicesWorld gives researchers a common benchmark for measuring and closing the gap between operating individual devices and coordinating them to achieve a shared goal.
 
 ## News
 
